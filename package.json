@@ -1,0 +1,31 @@
+{
+  "name": "@nanji-huaji/dsh-autodl-manager",
+  "version": "1.5.0",
+  "description": "Manage AutoDL Pro GPUs from DeepSeek Harness with per-session grants, estimated budgets and job-triggered shutdown.",
+  "license": "MIT",
+  "author": "Nanji-Huaji",
+  "repository": { "type": "git", "url": "git+https://github.com/Nanji-Huaji/dsh-autodl-manager.git" },
+  "homepage": "https://github.com/Nanji-Huaji/dsh-autodl-manager",
+  "bugs": { "url": "https://github.com/Nanji-Huaji/dsh-autodl-manager/issues" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "autodl", "gpu", "ssh"],
+  "engines": { "dsh": "^0.3.0-rc.4" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "main": "./index.js",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "manager.js", "registry.js", "provision.js", "api.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings", "@deepseek-ai/dsh-client-ui-session", "@deepseek-ai/dsh-client-locale"]
+    }
+  }
+}

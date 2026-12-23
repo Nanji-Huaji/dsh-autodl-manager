@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AutoDL manager",
+    "description": "In Settings → AutoDL, check status, SSH and discounted rates. Grant 24 hours of status-only access, one or repeated starts, or one new pay-as-you-go single-GPU instance within 24 hours. Pricing is checked after billing may have started. DSH attempts shutdown on pricing failure, insufficient funds or no job within 10 minutes of submission. The budget is not a hard cap. Jobs trigger shutdown, not release. The system disk still costs about ¥0.10/day while off. Back up and release the instance yourself. Instances run independently. To share one, select it in another session and join the grant. Sessions share the budget, deadline, GPU and SSH environment without isolation. Repeated-start participants and additional sessions joining a one-start run must each bind a job within 10 minutes. Automatic shutdown requires an online DSH host. AutoDL determines the final charge."
+  }
+}

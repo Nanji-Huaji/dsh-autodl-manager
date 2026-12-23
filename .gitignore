@@ -1,0 +1,10 @@
+.env*
+.npmrc
+.dsh/
+.ssh/
+*.pem
+*.key
+*.log
+*.tgz
+node_modules/
+coverage/

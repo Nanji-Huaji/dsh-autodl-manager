@@ -1,0 +1,3 @@
+- insert:
+    - id: autodl-manager
+      name: '@nanji-huaji/dsh-autodl-manager'
