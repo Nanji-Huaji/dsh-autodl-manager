@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "title": {
+    "en": "AutoDL Manager for DSH",
+    "zh": "AutoDL 实例管理插件源"
+  },
+  "plugins": [
+    {
+      "name": "@nanji-huaji/dsh-autodl-manager",
+      "title": {
+        "en": "AutoDL Manager",
+        "zh": "AutoDL 实例管理"
+      },
+      "description": {
+        "en": "Manage AutoDL Pro GPUs from DeepSeek Harness with per-session grants, estimated budgets and job-triggered shutdown.",
+        "zh": "管理 AutoDL Pro 实例，按会话授权查询、开关机或按预算创建单卡实例，支持在任务结束时请求关机。预算为估算，关机后磁盘仍计费。"
+      },
+      "author": "Nanji-Huaji",
+      "homepage": "https://github.com/Nanji-Huaji/dsh-autodl-manager",
+      "repository": {
+        "url": "https://github.com/Nanji-Huaji/dsh-autodl-manager"
+      },
+      "icon": "https://raw.githubusercontent.com/Nanji-Huaji/dsh-autodl-manager/0dbf4324668326dd0c3e6ab1f0c8853ed9047f7e/icon.svg",
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "autodl",
+          "gpu",
+          "ssh"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1798015479,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Nanji-Huaji/dsh-autodl-manager",
+            "commit": "0dbf4324668326dd0c3e6ab1f0c8853ed9047f7e"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
